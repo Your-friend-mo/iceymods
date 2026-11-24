@@ -1,0 +1,21 @@
+# IceyMods
+
+> IceyMods is a premier mobile application discovery catalog and repository providing verified games, mods, emulators, and utility packages for Android and iOS devices.
+
+## Core Navigation & Portals
+- [IceyMods Home](https://iceymods.org/): Official game and app catalog.
+- [About IceyMods](https://iceymods.org/about.html): Verification standards and editorial testing methodology.
+- [Contact IceyMods](https://iceymods.org/contact.html): Developer relations, DMCA, and support channels.
+- [https.//iceymods.org Portal](https://iceymods.org/https-iceymods-org.html): Verified index portal.
+- [https iceymods org Portal](https://iceymods.org/https-iceymods-org-portal.html): Repository catalog.
+- [iceymods org Directory](https://iceymods.org/iceymods-org.html): Direct mobile modding store.
+- [https iceymods com Hub](https://iceymods.org/https-iceymods-com.html): High-speed installer portal.
+- [https://iceymods.com Catalog](https://iceymods.org/iceymods-com.html): Fast mobile download directory.
+- [iceymod Repository](https://iceymods.org/iceymod.html): Tweaked apps and game mods directory.
+- [Privacy Policy](https://iceymods.org/privacy.html): User safety and data practices.
+- [Terms of Service](https://iceymods.org/terms.html): Usage guidelines and software licensing.
+- [XML Sitemap](https://iceymods.org/sitemap.xml): Complete URL index of all pages and product listings.
+
+## Product Offerings
+- 10 Verified Games with custom mod menus and feature sets.
+- 15 Utility and Entertainment Apps with ad-free, pro, and unlocked capabilities.
