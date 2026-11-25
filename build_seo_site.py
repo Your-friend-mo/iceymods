@@ -1958,18 +1958,18 @@ generate_keyword_pages()
 # 5. Generate XML Sitemap, robots.txt, and llms.txt
 def generate_sitemap_and_robots():
     sitemap_entries = [
-      ("https://iceymods.org/", "1.0", "daily"),
-      ("https://iceymods.org/about.html", "0.8", "monthly"),
-      ("https://iceymods.org/contact.html", "0.8", "monthly"),
-      ("https://iceymods.org/privacy.html", "0.5", "monthly"),
-      ("https://iceymods.org/terms.html", "0.5", "monthly")
+      ("https://iceymods.comee.online/", "1.0", "daily"),
+      ("https://iceymods.comee.online/about.html", "0.8", "monthly"),
+      ("https://iceymods.comee.online/contact.html", "0.8", "monthly"),
+      ("https://iceymods.comee.online/privacy.html", "0.5", "monthly"),
+      ("https://iceymods.comee.online/terms.html", "0.5", "monthly")
     ]
 
     for cfg in KEYWORD_PAGES_CONFIG:
-        sitemap_entries.append((f"https://iceymods.org/{cfg['file']}", "0.9", "weekly"))
+        sitemap_entries.append((f"https://iceymods.comee.online/{cfg['file']}", "0.9", "weekly"))
 
     for p in PRODUCTS:
-        sitemap_entries.append((f"https://iceymods.org/app/{p['slug']}.html", "0.8", "weekly"))
+        sitemap_entries.append((f"https://iceymods.comee.online/app/{p['slug']}.html", "0.8", "weekly"))
 
     sitemap_xml = [
       '<?xml version="1.0" encoding="UTF-8"?>',
@@ -1978,7 +1978,7 @@ def generate_sitemap_and_robots():
     for url, pri, freq in sitemap_entries:
         sitemap_xml.append(f"""  <url>
     <loc>{url}</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <changefreq>{freq}</changefreq>
     <priority>{pri}</priority>
   </url>""")
@@ -2023,7 +2023,7 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://iceymods.org/sitemap.xml
+Sitemap: https://iceymods.comee.online/sitemap.xml
 """
     with open(os.path.join(BASE_DIR, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(robots_txt)
@@ -2035,18 +2035,18 @@ Sitemap: https://iceymods.org/sitemap.xml
 > IceyMods is a premier mobile application discovery catalog and repository providing verified games, mods, emulators, and utility packages for Android and iOS devices.
 
 ## Core Navigation & Portals
-- [IceyMods Home](https://iceymods.org/): Official game and app catalog.
-- [About IceyMods](https://iceymods.org/about.html): Verification standards and editorial testing methodology.
-- [Contact IceyMods](https://iceymods.org/contact.html): Developer relations, DMCA, and support channels.
-- [https.//iceymods.org Portal](https://iceymods.org/https-iceymods-org.html): Verified index portal.
-- [https iceymods org Portal](https://iceymods.org/https-iceymods-org-portal.html): Repository catalog.
-- [iceymods org Directory](https://iceymods.org/iceymods-org.html): Direct mobile modding store.
-- [https iceymods com Hub](https://iceymods.org/https-iceymods-com.html): High-speed installer portal.
-- [https://iceymods.com Catalog](https://iceymods.org/iceymods-com.html): Fast mobile download directory.
-- [iceymod Repository](https://iceymods.org/iceymod.html): Tweaked apps and game mods directory.
-- [Privacy Policy](https://iceymods.org/privacy.html): User safety and data practices.
-- [Terms of Service](https://iceymods.org/terms.html): Usage guidelines and software licensing.
-- [XML Sitemap](https://iceymods.org/sitemap.xml): Complete URL index of all pages and product listings.
+- [IceyMods Home](https://iceymods.comee.online/): Official game and app catalog.
+- [About IceyMods](https://iceymods.comee.online/about.html): Verification standards and editorial testing methodology.
+- [Contact IceyMods](https://iceymods.comee.online/contact.html): Developer relations, DMCA, and support channels.
+- [https.//iceymods.org Portal](https://iceymods.comee.online/https-iceymods-org.html): Verified index portal.
+- [https iceymods org Portal](https://iceymods.comee.online/https-iceymods-org-portal.html): Repository catalog.
+- [iceymods org Directory](https://iceymods.comee.online/iceymods-org.html): Direct mobile modding store.
+- [https iceymods com Hub](https://iceymods.comee.online/https-iceymods-com.html): High-speed installer portal.
+- [https://iceymods.com Catalog](https://iceymods.comee.online/iceymods-com.html): Fast mobile download directory.
+- [iceymod Repository](https://iceymods.comee.online/iceymod.html): Tweaked apps and game mods directory.
+- [Privacy Policy](https://iceymods.comee.online/privacy.html): User safety and data practices.
+- [Terms of Service](https://iceymods.comee.online/terms.html): Usage guidelines and software licensing.
+- [XML Sitemap](https://iceymods.comee.online/sitemap.xml): Complete URL index of all pages and product listings.
 
 ## Product Offerings
 - 10 Verified Games with custom mod menus and feature sets.

@@ -31,4 +31,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://iceymods.org/sitemap.xml
+Sitemap: https://iceymods.comee.online/sitemap.xml
