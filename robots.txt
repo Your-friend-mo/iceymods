@@ -1,34 +1,28 @@
+# IceyMods Universal Crawler Policy
 User-agent: *
 Allow: /
+Disallow: /downloads/
 
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
+# AI Training and Search Agents
 User-agent: GPTBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
+User-agent: Google-Extended
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Perplexity-User
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Claude-Web
 Allow: /
 
-User-agent: CCBot
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://iceymods.comee.online/sitemap.xml

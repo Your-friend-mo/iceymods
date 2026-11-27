@@ -135,7 +135,7 @@ const GAMES_DATA = [
     reviewsCount: 6812,
     description: "Full Unlocked Storylines, Unlimited Money, Max Stats, Instant Unlocks & All Gallery Scenes!",
     icon: "https://iceymods.org/uploads/1762801975_icon_rewrewr.png",
-    bannerGradient: "linear-gradient(135deg, #6b21a8 0%, #9333ea 55%, #3b82f6 100%)"
+    bannerGradient: "linear-gradient(135deg, #ea580c 0%, #f97316 55%, #fbbf24 100%)"
   },
   {
     id: 10,
@@ -152,7 +152,7 @@ const GAMES_DATA = [
     reviewsCount: 8490,
     description: "Mod Menu -- Aimbot, ESP Wallhack, No Recoil, Unlimited CP & All Legendary Skins Unlocked!",
     icon: "https://iceymods.org/uploads/1767381588_icon_hd-call-of-duty-mobile-codm-game-official-logo-png-7017516947877289uky0ombog.png",
-    bannerGradient: "linear-gradient(135deg, #d97706 0%, #eab308 55%, #111827 100%)"
+    bannerGradient: "linear-gradient(135deg, #b45309 0%, #d97706 55%, #f59e0b 100%)"
   },
   {
     id: 8,
@@ -169,7 +169,7 @@ const GAMES_DATA = [
     reviewsCount: 3910,
     description: "Sideload IPA Apps Directly on iOS with Auto-Refresh, Custom Sources & No Jailbreak Needed!",
     icon: "https://iceymods.org/uploads/1762802420_icon_dsfsdf.png",
-    bannerGradient: "linear-gradient(135deg, #0f766e 0%, #14b8a6 55%, #2dd4bf 100%)"
+    bannerGradient: "linear-gradient(135deg, #059669 0%, #10b981 55%, #34d399 100%)"
   },
   {
     id: 11,
@@ -186,7 +186,7 @@ const GAMES_DATA = [
     reviewsCount: 5120,
     description: "Unlimited Coins & Gems, Maxed Legendary Players, Custom Kits, Freeze AI & Unlocked Stadiums!",
     icon: "https://iceymods.org/uploads/1767382057_icon_maxresdefault.jpg",
-    bannerGradient: "linear-gradient(135deg, #1e40af 0%, #2563eb 55%, #14d46b 100%)"
+    bannerGradient: "linear-gradient(135deg, #15803d 0%, #22c55e 55%, #86efac 100%)"
   },
   {
     id: 14,
@@ -199,11 +199,11 @@ const GAMES_DATA = [
     size: "138 MB",
     downloads: "850K+",
     ageRating: "+12",
-    os: "Windows 10/11",
+    os: "iOS / Android",
     reviewsCount: 5981,
-    description: "Mod Menu -- Auto Aim, Auto Headshot, Aim When See & More!",
+    description: "Mod Menu -- Auto Aim, Auto Headshot, Aim When See, Diamond Hack & ESP Antenna!",
     icon: "https://iceymods.org/uploads/1767840476_icon_400x400ia-75.webp",
-    bannerGradient: "linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #38bdf8 100%)"
+    bannerGradient: "linear-gradient(135deg, #c2410c 0%, #ea580c 55%, #f97316 100%)"
   },
   {
     id: 3,
@@ -220,7 +220,7 @@ const GAMES_DATA = [
     reviewsCount: 4730,
     description: "Unlimited Gems & Coins, All Characters Unlocked, No Skill Cooldown & Map Radar Vision!",
     icon: "https://iceymods.org/uploads/1762802045_icon_wewrew.png",
-    bannerGradient: "linear-gradient(135deg, #ea580c 0%, #f59e0b 55%, #38bdf8 100%)"
+    bannerGradient: "linear-gradient(135deg, #7c3aed 0%, #8b5cf6 55%, #c084fc 100%)"
   },
   {
     id: 4,
@@ -237,7 +237,7 @@ const GAMES_DATA = [
     reviewsCount: 3420,
     description: "Unlimited Boosters, Infinite Coins, Extra Moves & Legendary Perks Unlocked!",
     icon: "https://iceymods.org/uploads/1762802121_icon_ertertre.png",
-    bannerGradient: "linear-gradient(135deg, #7c3aed 0%, #ec4899 55%, #f97316 100%)"
+    bannerGradient: "linear-gradient(135deg, #db2777 0%, #ec4899 55%, #f472b6 100%)"
   },
   {
     id: 12,
@@ -254,7 +254,7 @@ const GAMES_DATA = [
     reviewsCount: 4180,
     description: "Unlimited Money & Gold, All Trucks Unlocked, No Fuel Consumption & Custom Skins!",
     icon: "https://iceymods.org/uploads/1767392428_icon_unnamed.png",
-    bannerGradient: "linear-gradient(135deg, #334155 0%, #0284c7 55%, #38bdf8 100%)"
+    bannerGradient: "linear-gradient(135deg, #0284c7 0%, #0369a1 55%, #075985 100%)"
   },
   {
     id: 26,
@@ -271,7 +271,211 @@ const GAMES_DATA = [
     reviewsCount: 12840,
     description: "Mobile Edition Preview -- Vice City Open World, Full Mod Menu, God Mode, All Vehicles & Unlimited Cash!",
     icon: "https://iceymods.org/uploads/1795235854_icon_gta_vi_desktop_icon_by_jolu42_dgj6whz-fullview.png",
-    bannerGradient: "linear-gradient(135deg, #dc2626 0%, #ef4444 50%, #f97316 100%)"
+    bannerGradient: "linear-gradient(135deg, #9333ea 0%, #c026d3 55%, #e11d48 100%)"
+  },
+  {
+    id: 27,
+    slug: "minecraft-mod-menu",
+    type: "game",
+    name: "Minecraft Mod Menu",
+    categoryLabel: "Adventure",
+    categories: ["adventure"],
+    rating: "4.9",
+    size: "180 MB",
+    downloads: "2.1M+",
+    ageRating: "+7",
+    os: "iOS / Android / PC",
+    reviewsCount: 18940,
+    description: "God Mode, Flight, Unlocked All Skins, Texture Packs, Infinite Items, X-Ray Vision & Instant Mine!",
+    icon: "https://iceymods.org/uploads/1762802045_icon_wewrew.png",
+    bannerGradient: "linear-gradient(135deg, #15803d 0%, #16a34a 55%, #86efac 100%)"
+  },
+  {
+    id: 28,
+    slug: "brawl-stars-mod",
+    type: "game",
+    name: "Brawl Stars Mod",
+    categoryLabel: "Action",
+    categories: ["action"],
+    rating: "4.9",
+    size: "240 MB",
+    downloads: "1.8M+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 15320,
+    description: "Private Server, Unlimited Gems, All 80+ Brawlers Unlocked, Hypercharges, Custom Maps & Instant Max Level!",
+    icon: "https://iceymods.org/uploads/1770072919_icon_JXnDbKWe_400x400.jpg",
+    bannerGradient: "linear-gradient(135deg, #7c3aed 0%, #9333ea 55%, #f59e0b 100%)"
+  },
+  {
+    id: 29,
+    slug: "carx-street-mod",
+    type: "game",
+    name: "CarX Street Mod",
+    categoryLabel: "Simulation",
+    categories: ["simulation"],
+    rating: "4.8",
+    size: "1.1 GB",
+    downloads: "940K+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 8740,
+    description: "Unlimited Money, All Supercars Unlocked, Max Engine Tuning, Unlimited Nitro & Sunset City Open Map!",
+    icon: "https://iceymods.org/uploads/1767392428_icon_unnamed.png",
+    bannerGradient: "linear-gradient(135deg, #b91c1c 0%, #dc2626 55%, #f97316 100%)"
+  },
+  {
+    id: 30,
+    slug: "fc-mobile-26-mod",
+    type: "game",
+    name: "FC Mobile 26 Mod",
+    categoryLabel: "Sports",
+    categories: ["sports"],
+    rating: "4.9",
+    size: "160 MB",
+    downloads: "1.3M+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 11200,
+    description: "Unlimited FC Points, Infinite Coins, 99 OVR Max Player Stats, Freeze AI, Auto Win & All Kits Unlocked!",
+    icon: "https://iceymods.org/uploads/1767382057_icon_maxresdefault.jpg",
+    bannerGradient: "linear-gradient(135deg, #047857 0%, #059669 55%, #10b981 100%)"
+  },
+  {
+    id: 31,
+    slug: "genshin-impact-mod",
+    type: "game",
+    name: "Genshin Impact Mod",
+    categoryLabel: "RPG",
+    categories: ["rpg"],
+    rating: "4.9",
+    size: "420 MB",
+    downloads: "1.5M+",
+    ageRating: "+12",
+    os: "iOS / Android / PC",
+    reviewsCount: 14800,
+    description: "God Mode, Infinite Primogems, Unlimited Stamina, Skill Cooldown Bypass, 120 FPS Unlock & Auto Loot!",
+    icon: "https://iceymods.org/uploads/1767840476_icon_400x400ia-75.webp",
+    bannerGradient: "linear-gradient(135deg, #0369a1 0%, #0284c7 55%, #38bdf8 100%)"
+  },
+  {
+    id: 32,
+    slug: "monopoly-go-mod",
+    type: "game",
+    name: "Monopoly GO Mod",
+    categoryLabel: "Casual",
+    categories: ["casual"],
+    rating: "4.8",
+    size: "148 MB",
+    downloads: "1.7M+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 13600,
+    description: "Unlimited Free Dice Rolls, Airplane Mode Helper, Auto High Roller, Gold Stickers & Infinite Cash!",
+    icon: "https://iceymods.org/uploads/1762802420_icon_dsfsdf.png",
+    bannerGradient: "linear-gradient(135deg, #b45309 0%, #d97706 55%, #fbbf24 100%)"
+  },
+  {
+    id: 33,
+    slug: "clash-of-clans-mod",
+    type: "game",
+    name: "Clash of Clans Mod",
+    categoryLabel: "Strategy",
+    categories: ["strategy"],
+    rating: "4.9",
+    size: "175 MB",
+    downloads: "2.4M+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 21500,
+    description: "Private Server (Nulls Clash) -- Unlimited Gems, Gold, Elixir, Town Hall 17 Max Buildings & Custom Heroes!",
+    icon: "https://iceymods.org/uploads/1789846380_icon_for%20poke.jfif",
+    bannerGradient: "linear-gradient(135deg, #c2410c 0%, #ea580c 55%, #fb923c 100%)"
+  },
+  {
+    id: 34,
+    slug: "geometry-dash-mod",
+    type: "game",
+    name: "Geometry Dash Mod",
+    categoryLabel: "Action",
+    categories: ["action"],
+    rating: "4.9",
+    size: "98 MB",
+    downloads: "1.1M+",
+    ageRating: "+12",
+    os: "iOS / Android / PC",
+    reviewsCount: 9800,
+    description: "Full 2.2 Version Unlocked, Practice Music Hack, All Icons & Colors Unlocked, Noclip Mode & Speedhack!",
+    icon: "https://iceymods.org/uploads/1771270844_icon_i-just-got-geode-what-mods-should-i-install-v0-tmkbgkt6k32f1.webp",
+    bannerGradient: "linear-gradient(135deg, #4f46e5 0%, #6366f1 55%, #a5b4fc 100%)"
+  },
+  {
+    id: 35,
+    slug: "survivor-io-mod",
+    type: "game",
+    name: "Survivor.io Mod",
+    categoryLabel: "RPG",
+    categories: ["rpg"],
+    rating: "4.8",
+    size: "185 MB",
+    downloads: "820K+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 7400,
+    description: "God Mode, High Damage, Unlimited Gems, Infinite Energy, Instant Evos & Auto Kill All Waves!",
+    icon: "https://iceymods.org/uploads/1767840476_icon_400x400ia-75.webp",
+    bannerGradient: "linear-gradient(135deg, #6d28d9 0%, #8b5cf6 55%, #c4b5fd 100%)"
+  },
+  {
+    id: 36,
+    slug: "among-us-mod-menu",
+    type: "game",
+    name: "Among Us Mod Menu",
+    categoryLabel: "Casual",
+    categories: ["casual"],
+    rating: "4.7",
+    size: "160 MB",
+    downloads: "1.6M+",
+    ageRating: "+12",
+    os: "iOS / Android / PC",
+    reviewsCount: 12900,
+    description: "Always Impostor, No Kill Cooldown, Wallhack, Speed Boost, All Hats, Pets & Skins Unlocked!",
+    icon: "https://iceymods.org/uploads/1762802247_icon_fgdfgfdg.png",
+    bannerGradient: "linear-gradient(135deg, #be123c 0%, #e11d48 55%, #fda4af 100%)"
+  },
+  {
+    id: 37,
+    slug: "pubg-mobile-mod-menu",
+    type: "game",
+    name: "PUBG Mobile Mod Menu",
+    categoryLabel: "Action",
+    categories: ["action"],
+    rating: "4.8",
+    size: "195 MB",
+    downloads: "1.9M+",
+    ageRating: "+16",
+    os: "iOS / Android",
+    reviewsCount: 16700,
+    description: "ESP Wallhack, Aimbot, Zero Recoil, 90/120 FPS Unlock, Magic Bullet, Anti-Ban Host Protection!",
+    icon: "https://iceymods.org/uploads/1767381588_icon_hd-call-of-duty-mobile-codm-game-official-logo-png-7017516947877289uky0ombog.png",
+    bannerGradient: "linear-gradient(135deg, #854d0e 0%, #a16207 55%, #ca8a04 100%)"
+  },
+  {
+    id: 38,
+    slug: "asphalt-legends-unite-mod",
+    type: "game",
+    name: "Asphalt Legends Unite Mod",
+    categoryLabel: "Simulation",
+    categories: ["simulation"],
+    rating: "4.8",
+    size: "180 MB",
+    downloads: "750K+",
+    ageRating: "+12",
+    os: "iOS / Android",
+    reviewsCount: 6200,
+    description: "Unlimited Tokens & Credits, Infinite Nitro, Ghost Mode, All S-Class Hypercars Unlocked & Max Stars!",
+    icon: "https://iceymods.org/uploads/1767392428_icon_unnamed.png",
+    bannerGradient: "linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #3b82f6 100%)"
   }
 ];
 
@@ -291,7 +495,7 @@ const APPS_DATA = [
     reviewsCount: 7340,
     description: "Bitizenship + God Mode Unlocked, Boss Mode, Job Packs & Unlimited Money!",
     icon: "https://iceymods.org/uploads/1762801890_icon_eterte.png",
-    bannerGradient: "linear-gradient(135deg, #dc2626 0%, #ef4444 55%, #f97316 100%)"
+    bannerGradient: "linear-gradient(135deg, #e11d48 0%, #f43f5e 55%, #fb7185 100%)"
   },
   {
     id: 6,
@@ -308,7 +512,7 @@ const APPS_DATA = [
     reviewsCount: 10250,
     description: "100% Working Mod Store -- Fast Downloads, Verified APKs & Daily Updated Game Mods!",
     icon: "https://iceymods.org/uploads/1762802247_icon_fgdfgfdg.png",
-    bannerGradient: "linear-gradient(135deg, #15803d 0%, #22c55e 55%, #4ade80 100%)"
+    bannerGradient: "linear-gradient(135deg, #16a34a 0%, #22c55e 55%, #4ade80 100%)"
   },
   {
     id: 25,
@@ -325,7 +529,7 @@ const APPS_DATA = [
     reviewsCount: 8120,
     description: "Keyless Script Executor with Built-in Script Hub, High UNC Support & Anti-Ban Protection!",
     icon: "https://iceymods.org/uploads/1793128079_icon_Delta_Executor-_Favicon.webp",
-    bannerGradient: "linear-gradient(135deg, #09090b 0%, #27272a 55%, #52525b 100%)"
+    bannerGradient: "linear-gradient(135deg, #4f46e5 0%, #6366f1 55%, #818cf8 100%)"
   },
   {
     id: 5,
@@ -342,7 +546,7 @@ const APPS_DATA = [
     reviewsCount: 3890,
     description: "Unlimited Gems, Infinite Coins, Max Energy, Recruit Tokens & All Stadiums Unlocked!",
     icon: "https://iceymods.org/uploads/1762802180_icon_rtwerew.png",
-    bannerGradient: "linear-gradient(135deg, #b91c1c 0%, #ef4444 55%, #60a5fa 100%)"
+    bannerGradient: "linear-gradient(135deg, #2563eb 0%, #3b82f6 55%, #60a5fa 100%)"
   },
   {
     id: 7,
@@ -359,7 +563,7 @@ const APPS_DATA = [
     reviewsCount: 9120,
     description: "Mod Menu -- Unlimited Coins & Keys, All Characters & Hoverboards, Infinite Jump & No Clip!",
     icon: "https://iceymods.org/uploads/1762802355_icon_ewrewrewr.jpg",
-    bannerGradient: "linear-gradient(135deg, #7e22ce 0%, #ec4899 55%, #f59e0b 100%)"
+    bannerGradient: "linear-gradient(135deg, #d97706 0%, #f59e0b 55%, #fbbf24 100%)"
   },
   {
     id: 18,
@@ -376,7 +580,7 @@ const APPS_DATA = [
     reviewsCount: 4610,
     description: "Full Mobile Port -- Create Custom Miis, Unlock All Outfits, Unlimited Island Funds & Events!",
     icon: "https://iceymods.org/uploads/1776876971_icon_tomodachi-life-living-the-dream_5vvx.jpg",
-    bannerGradient: "linear-gradient(135deg, #0ea5e9 0%, #38bdf8 55%, #facc15 100%)"
+    bannerGradient: "linear-gradient(135deg, #0d9488 0%, #14b8a6 55%, #2dd4bf 100%)"
   },
   {
     id: 16,
@@ -393,7 +597,7 @@ const APPS_DATA = [
     reviewsCount: 5430,
     description: "Geometry Dash Mod Loader -- Install Hundreds of Mods, Built-in Index & Instant Updates!",
     icon: "https://iceymods.org/uploads/1771270844_icon_i-just-got-geode-what-mods-should-i-install-v0-tmkbgkt6k32f1.webp",
-    bannerGradient: "linear-gradient(135deg, #1e1b4b 0%, #4338ca 55%, #a855f7 100%)"
+    bannerGradient: "linear-gradient(135deg, #4338ca 0%, #6366f1 55%, #a5b4fc 100%)"
   },
   {
     id: 13,
@@ -410,7 +614,7 @@ const APPS_DATA = [
     reviewsCount: 11400,
     description: "70+ Features Mod Menu -- Fly, Wallhack, God Mode, Speed Hack, Teleport & Night Mode!",
     icon: "https://iceymods.org/uploads/1767475865_icon_c4c28132e4907f73ea0430d18d769c06276e39cc.png",
-    bannerGradient: "linear-gradient(135deg, #18181b 0%, #3f3f46 55%, #71717a 100%)"
+    bannerGradient: "linear-gradient(135deg, #be123c 0%, #e11d48 55%, #fb7185 100%)"
   },
   {
     id: 22,
@@ -427,7 +631,7 @@ const APPS_DATA = [
     reviewsCount: 3650,
     description: "All Weeks Unlocked, Custom Mod Packs, Botplay Mode, Smooth 60 FPS & Touch Controls!",
     icon: "https://iceymods.org/uploads/1784158638_icon_erfwe.webp",
-    bannerGradient: "linear-gradient(135deg, #0284c7 0%, #ec4899 55%, #facc15 100%)"
+    bannerGradient: "linear-gradient(135deg, #6d28d9 0%, #7c3aed 55%, #a78bfa 100%)"
   },
   {
     id: 20,
@@ -444,7 +648,7 @@ const APPS_DATA = [
     reviewsCount: 5890,
     description: "No Ads, Unlimited Revives, Score Multiplier, Smart Hint Overlay & Custom Block Themes!",
     icon: "https://iceymods.org/uploads/1778537852_icon_unnamed.jpg",
-    bannerGradient: "linear-gradient(135deg, #1d4ed8 0%, #ef4444 50%, #22c55e 100%)"
+    bannerGradient: "linear-gradient(135deg, #0284c7 0%, #0ea5e9 55%, #38bdf8 100%)"
   },
   {
     id: 17,
@@ -461,7 +665,7 @@ const APPS_DATA = [
     reviewsCount: 4410,
     description: "Unlimited Coins & Gems, All City Districts Unlocked, Maxed Boards & Speed Multiplier!",
     icon: "https://iceymods.org/uploads/1776207921_icon_maxresdefault.jpg",
-    bannerGradient: "linear-gradient(135deg, #0284c7 0%, #6366f1 55%, #ec4899 100%)"
+    bannerGradient: "linear-gradient(135deg, #ca8a04 0%, #eab308 55%, #fde047 100%)"
   },
   {
     id: 15,
@@ -478,7 +682,7 @@ const APPS_DATA = [
     reviewsCount: 8930,
     description: "Private Server with All Brawlers Maxed, Unlimited Gems & Gold, All Skins & Hypercharges!",
     icon: "https://iceymods.org/uploads/1770072919_icon_JXnDbKWe_400x400.jpg",
-    bannerGradient: "linear-gradient(135deg, #7c3aed 0%, #db2777 55%, #38bdf8 100%)"
+    bannerGradient: "linear-gradient(135deg, #9333ea 0%, #a855f7 55%, #c084fc 100%)"
   },
   {
     id: 24,
@@ -495,7 +699,7 @@ const APPS_DATA = [
     reviewsCount: 5340,
     description: "Unlimited Spins, Infinite Coins, Free Cards & Instant Village Upgrades!",
     icon: "https://iceymods.org/uploads/1790635905_icon_images.jfif",
-    bannerGradient: "linear-gradient(135deg, #db2777 0%, #f59e0b 55%, #facc15 100%)"
+    bannerGradient: "linear-gradient(135deg, #dc2626 0%, #ef4444 55%, #f87171 100%)"
   },
   {
     id: 19,
@@ -512,7 +716,7 @@ const APPS_DATA = [
     reviewsCount: 3120,
     description: "HD Wireless Screen Mirroring, Low-Latency Casting, Pro Features Unlocked & Ad-Free!",
     icon: "https://iceymods.org/uploads/1777416740_icon_ChatGPT%20Image%20Apr%2028,%202026,%2003_50_49%20PM.png",
-    bannerGradient: "linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #38bdf8 100%)"
+    bannerGradient: "linear-gradient(135deg, #059669 0%, #10b981 55%, #6ee7b7 100%)"
   },
   {
     id: 21,
