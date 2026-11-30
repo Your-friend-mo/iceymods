@@ -110,6 +110,8 @@ for dirpath, _, filenames in os.walk(root):
         ext = os.path.splitext(f)[1].lower()
         if ext not in allowed_exts:
             continue
+        if 'original_' in f or 'index_clean_base' in f:
+            continue
         full_path = os.path.join(dirpath, f)
         rel_path = '/' + os.path.relpath(full_path, root).replace('\\', '/')
         with open(full_path, 'rb') as fp:

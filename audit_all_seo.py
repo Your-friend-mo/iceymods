@@ -14,6 +14,10 @@ for fpath in html_files:
     with open(fpath, "r", encoding="utf-8") as fp:
         c = fp.read()
 
+    # Skip reference files
+    if "original_" in fname or "index_clean_base" in fname:
+        continue
+
     # Skip 404.html for some catalog checks
     is_404 = "404.html" in fname
 

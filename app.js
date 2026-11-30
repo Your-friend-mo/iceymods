@@ -51,7 +51,7 @@
 
     track.innerHTML = FEATURED_SLIDES.map((slide) => `
       <div
-        class="featured-card relative h-44 rounded-2xl overflow-hidden shadow-lg bg-cover bg-center cursor-pointer select-none flex-shrink-0"
+        class="swiper-slide featured-card relative h-44 rounded-2xl overflow-hidden shadow-lg bg-cover bg-center cursor-pointer select-none flex-shrink-0"
         style="background-image: url('${slide.bgImage}');"
         data-open-modal="${slide.appId}"
       >
@@ -623,7 +623,23 @@
   // --- Init ---
   function init() {
     applyTheme(state.theme);
-    renderFeatured();
+        renderFeatured();
+    if (typeof Swiper !== "undefined") {
+      new Swiper(".swiper-container", {
+        slidesPerView: 1.2,
+        spaceBetween: 16,
+        loop: true,
+        autoplay: {
+          delay: 3500,
+          disableOnInteraction: false,
+        },
+        breakpoints: {
+          640: { slidesPerView: 2.2, spaceBetween: 20 },
+          1024: { slidesPerView: 3.2, spaceBetween: 20 },
+          1280: { slidesPerView: 4, spaceBetween: 20 },
+        },
+      });
+    }
     renderCategoryBar("homeCategories");
     renderCategoryBar("gamesCategories");
     renderGamesGrids();

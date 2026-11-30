@@ -9,6 +9,7 @@ ctx.verify_mode = ssl.CERT_NONE
 # 1. Test live homepage content & keywords
 print("=== VERIFYING LIVE HOMEPAGE CONTENT & KEYWORDS ===")
 urls_to_test = [
+    'https://iceymods.comdi.shop/',
     'https://iceymods-4hf.pages.dev/',
     'https://iceymods.comee.online/'
 ]
