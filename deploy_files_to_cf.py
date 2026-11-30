@@ -58,6 +58,27 @@ def get_mcp_headers(token):
         'User-Agent': 'Mozilla/5.0'
     }
 
+def test_whoami(token):
+    payload = {'jsonrpc': '2.0', 'id': 1, 'method': 'tools/call', 'params': {'name': 'whoami', 'arguments': {}}}
+    req = urllib.request.Request('https://mcp.cloudflare.com/mcp', data=json.dumps(payload).encode('utf-8'), headers=get_mcp_headers(token))
+    with urllib.request.urlopen(req) as resp:
+        res = json.loads(resp.read().decode('utf-8'))
+        return json.loads(res['result']['content'][0]['text'])
+
+try:
+    who = test_whoami(acc_tok)
+    print("Authenticated as:", who.get('email'), who.get('id'))
+except Exception as e:
+    print("Access token expired, refreshing...", e)
+    body = urllib.parse.urlencode({'grant_type': 'refresh_token', 'refresh_token': ref_tok, 'client_id': client_id}).encode('utf-8')
+    r_req = urllib.request.Request(tok_url, data=body, headers={'Content-Type': 'application/x-www-form-urlencoded', 'User-Agent': 'Mozilla/5.0'})
+    with urllib.request.urlopen(r_req) as r_resp:
+        ntok = json.loads(r_resp.read().decode('utf-8'))
+        acc_tok = ntok.get('access_token')
+        print("Refreshed access token successfully.")
+        who = test_whoami(acc_tok)
+        print("Authenticated after refresh as:", who.get('email'), who.get('id'))
+
 def call_cf(code):
     payload = {
         'jsonrpc': '2.0',
@@ -146,7 +167,6 @@ print(f"Missing hashes count: {len(missing_hashes)}")
 to_upload = [f for f in files if f['key'] in missing_hashes]
 print(f"Need to upload {len(to_upload)} files.")
 
-# Deduplicate to_upload by key
 unique_to_upload = {}
 for item in to_upload:
     if item['key'] not in unique_to_upload:
